@@ -16,7 +16,7 @@ Pershing Square's March 25, 2020 investor letter reported $2.6bn of proceeds fro
 
 Primary sources:
 - https://pershingsquareholdings.com/wp-content/uploads/2020/03/Pershing-Square-Capital-Management-L.P.-Releases-Letter-to-Investors-March-25-2020.pdf
-- https://assets.pershingsquareholdings.com/2023/02/09104816/2023-Annual-Investor-Presentation.pdf
+- https://assets.pershingsquareholdings.com/2024/03/22201541/Pershing-Square-Holdings-Ltd.-2023-Annual-Report.pdf
 
 Transferable lesson: pre-budgeted convex hedges can create liquidity for dislocation buying. CDS are complex instruments with basis, counterparty, margin, liquidity and path risks; large notional is not low risk.
 
