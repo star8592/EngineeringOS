@@ -128,3 +128,60 @@ The 11.3 GiB free-VRAM snapshot is below the approximately 13.6 GiB peak reporte
 - Qwen3-TTS 0.6B CustomVoice model card and Apache-2.0 declaration: https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
 - Vimoo 1.0 technical report and GPU memory results: https://vimoo.ai/research
 - Vimoo official 16 GB ComfyUI memory guidance: https://github.com/Vimoo-AI/ComfyUI-Vimoo/blob/main/docs/performance.md
+
+
+## 2026-11-29 follow-up: local TTS comparison and non-Glyph checkpoint compatibility
+
+### Qwen3-TTS: two real Z890 GPU generations
+
+An isolated project environment and model cache were created under `/mnt/disk1/ai-rnd/qwen3-tts`; the H3 Studio environment and its running ComfyUI service were not modified. The environment is a Python 3.13.5 venv overlay with `--system-site-packages`, inheriting the existing Torch/Torchaudio runtime read-only and installing Qwen-specific packages into the new venv:
+
+- `qwen-tts==0.1.1`, `transformers==4.57.3`, `accelerate==1.12.0`, `sox==1.5.0`.
+- Inherited Torch/Torchaudio: `2.10.0+cu128`; RTX 5070 Ti, compute capability (12,0). No FlashAttention was installed; both tests used PyTorch SDPA. Gradio was intentionally omitted because the API inference path does not need the demo UI.
+- Both official model cards declare Apache-2.0. Model revisions are pinned below.
+
+The same 40-word Broad Street narration was generated twice:
+
+| Measurement | 0.6B CustomVoice / Aiden | 1.7B VoiceDesign |
+|---|---:|---:|
+| Model revision | `85e237c12c027371202489a0ec509ded67b5e4b5` | `5ecdb67327fd37bb2e042aab12ff7391903235d3` |
+| Load time | 13.139 s | 20.608 s |
+| Generation time | 28.164 s | 25.734 s |
+| Output duration | 12.72 s | 15.28 s |
+| Real-time factor (generation / audio duration) | 2.214 | 1.684 |
+| Peak allocated VRAM | 2,440.6 MiB | 4,445.1 MiB |
+| Peak reserved VRAM | 2,646.0 MiB | 4,778.0 MiB |
+| Output format | 24 kHz, mono, PCM16 WAV | 24 kHz, mono, PCM16 WAV |
+| Output SHA-256 | `84aa884f7b2560da9ba585b741f1788cf23e9aa0043219bb1358f5307ad44d2d` | `eadb481816178d513f0d6f3ec7a46452ca4f6b7e828c4b169bc8239450ce3f49` |
+
+Both files passed FFmpeg decode and volume inspection. Aiden sample: mean `-23.1 dB`, max `-3.4 dB`; VoiceDesign sample: mean `-23.8 dB`, max `-3.3 dB`. Silence detection found several 0.27–0.69 second pauses in the VoiceDesign sample, consistent with its deliberately measured pacing. These objective checks do not prove pronunciation, naturalness or emotional fit. Human listening and editorial acceptance remain open.
+
+Local listening page: `/mnt/disk1/ai-rnd/qwen3-tts/output/compare.html`. Audio and JSON receipts are in the same output directory. Model files and caches remain on the data volume.
+
+### Vimoo: Apache-licensed ByT5 base checkpoint compatibility test
+
+The fallback hypothesis is now stronger than source inspection alone:
+
+1. The official Google `google/byt5-small` model card declares Apache-2.0. Its base checkpoint has `shared.weight` shape `384 × 1472`; it is not Glyph-finetuned.
+2. The current ComfyUI Vimoo config expects vocabulary size 1510 and hidden size 1472. A compatibility-only checkpoint was constructed by retaining the Google base encoder tensors and zero-padding the shared embedding from 384 to 1510 rows. No Glyph-SDXL-v2 checkpoint or its uncertain training data was used.
+3. The derived file `vimoo-byt5-base-no-glyph.safetensors` is 877,273,296 bytes, SHA-256 `78132ec987c579c137a7df4463ae1facac95c66faeb52b1fa0505e83b4c60b88`.
+4. CPU-only ComfyUI `ByT5SmallModel.load_sd` returned **All keys matched successfully**, with 0 missing keys, 0 unexpected keys and loaded shared shape `1510 × 1472`.
+5. Official `VimooTextEncode` exposes `glyph_conditioning=False`; source inspection shows that this omits ByT5 glyph tokens and emits zero glyph conditioning/masks. Use this option for both prompts and add all titles/subtitles in FFmpeg. Do not use this base checkpoint with glyph conditioning enabled.
+
+**Acceptance boundary:** this proves base-checkpoint shape/load compatibility in the ComfyUI core only. It does not yet prove the complete Vimoo loader, Qwen+Vimoo text-conditioning graph, video sampler, output quality or production suitability. The next minimal test must use a dedicated ComfyUI-Vimoo environment and the supplied I2V Distilled workflow, with glyph conditioning off and no in-frame text.
+
+### Dedicated Vimoo environment requirement
+
+A read-only check of the existing H3 Studio ComfyUI found:
+
+- ComfyUI revision `3aba3daef37af4692c86cf5b2122b488ab941325`, version string `v0.33.0-27-g3aba3dae`.
+- Torch `2.10.0+cu128`; the official Vimoo ComfyUI quick start specifies ComfyUI 0.34.0+ and Torch 2.9.0 + CUDA 13.0. The existing H3 checkout also contains untracked user files. Do not upgrade, clean, modify or reuse it as the video runtime.
+- Therefore the next integration test requires a separate ComfyUI checkout and environment under `/mnt/disk1/ai-rnd/vimoo`, pinned to the official plugin requirements. No such environment or plugin installation has been claimed complete yet.
+
+At the latest resource snapshot, RTX 5070 Ti had 11,976 MiB free while the H3 Studio ComfyUI process remained active. Vimoo's technical report states approximately 13.6 GB peak for its offloaded 720p/121-frame pipeline. Do not start that full job with the current free-memory headroom. Wait for a permitted GPU window or qualify a smaller resolution under the official 16 GB launch/offload settings; never kill or reconfigure the H3 process to free VRAM.
+
+## Updated decision
+
+- **TTS:** keep both Qwen variants. Use 1.7B VoiceDesign as the first human-listening candidate (lower measured RTF and more controllable narrator design); retain 0.6B CustomVoice as the lower-VRAM fallback. This is a candidate ranking, not a subjective quality pass.
+- **Video:** retain Vimoo as the first candidate, but use the tested Apache-licensed base ByT5 checkpoint only with glyph conditioning disabled. Keep the original Glyph-SDXL-v2 fine-tuned weights blocked pending explicit weight-license and provenance evidence.
+- **Engineering:** the existing H3 Studio environment remains untouched. Build a dedicated Vimoo ComfyUI runtime on the data disk, then run the smallest I2V Distilled end-to-end sample when the GPU has adequate headroom.
