@@ -28,3 +28,10 @@ Separate retrieval relevance, evidence faithfulness, provenance, grade/genre fit
 
 ## Reusable pattern
 For professional knowledge tools, preserve the chain: user input → retrieved candidate with provenance → constrained model proposal → deterministic validator → human confirmation → outcome measurement. Keep model quality, retrieval quality and real learning outcomes as separate claims.
+
+## Reusable implementation references
+- Contract validator: https://github.com/star8592/writing-doctor/blob/main/emma_knowledge/diagnostic_contract.py
+- Provenance audit: https://github.com/star8592/writing-doctor/blob/main/emma_knowledge/audit_knowledge.py
+- Guarded retrieval: https://github.com/star8592/writing-doctor/blob/main/emma_knowledge/guarded_search.py
+- Teacher workbench: https://github.com/star8592/writing-doctor/blob/main/tools/diagnostic-workbench.html
+- Evaluation rubric: https://github.com/star8592/writing-doctor/blob/main/evaluation/rag-writing-rubric-v1.json
