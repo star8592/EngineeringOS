@@ -185,3 +185,65 @@ At the latest resource snapshot, RTX 5070 Ti had 11,976 MiB free while the H3 St
 - **TTS:** keep both Qwen variants. Use 1.7B VoiceDesign as the first human-listening candidate (lower measured RTF and more controllable narrator design); retain 0.6B CustomVoice as the lower-VRAM fallback. This is a candidate ranking, not a subjective quality pass.
 - **Video:** retain Vimoo as the first candidate, but use the tested Apache-licensed base ByT5 checkpoint only with glyph conditioning disabled. Keep the original Glyph-SDXL-v2 fine-tuned weights blocked pending explicit weight-license and provenance evidence.
 - **Engineering:** the existing H3 Studio environment remains untouched. Build a dedicated Vimoo ComfyUI runtime on the data disk, then run the smallest I2V Distilled end-to-end sample when the GPU has adequate headroom.
+
+
+## 2026-11-29 follow-up: isolated ComfyUI-Vimoo runtime and workflow qualification
+
+### Separate runtime created without touching H3 Studio
+
+A dedicated runtime was prepared on the Z890 data volume:
+
+- ComfyUI v0.38.0, commit `6b747c0428c343e1417219641db93a4fb7cb69ae`.
+- ComfyUI-Vimoo commit `b6a0fbc6215a726a63447e4fc31c7ce75306d3cd`.
+- Python 3.13.5; Torch `2.9.0+cu130`; CUDA 13.0; torchvision `0.24.0+cu130`; torchaudio `2.9.0+cu130`; Transformers `4.57.3`.
+- Hardware recognized as RTX 5070 Ti, compute capability (12,0).
+- All environment, model cache, model files, inputs, outputs, temp and user state are under `/mnt/disk1/ai-rnd/vimoo` and `/mnt/disk1/.cache`. The existing H3 Studio ComfyUI checkout at port 18766 (v0.33.0-27-g3aba3dae, Torch 2.10.0+cu128) was not upgraded, cleaned, reused or modified.
+
+### Actual upstream tests
+
+Tests were run with `CUDA_VISIBLE_DEVICES=""` so they did not consume GPU memory:
+
+- Ruff check: PASS.
+- Ruff format check: PASS (39 files already formatted).
+- ComfyUI-Vimoo CPU unit suite: 308 tests, 6 skipped, 0 failures.
+- Frontend Node tests: 8 passed, 0 failures (Node 22.22.1).
+- `pip check`: no broken requirements.
+
+The suite emitted warnings about intentionally uninitialized fake model operations in CPU fixtures; the test result was still OK. No real Vimoo checkpoint was loaded during these tests.
+
+### Public-domain historical reference and custom no-Glyph workflow
+
+A reference asset was downloaded from Wellcome Collection:
+
+- Work: “A map taken from a report by Dr. John Snow”, identifier L0072917, from the 1855 report on the 1854 Soho cholera outbreak.
+- Rights: Public Domain Mark; Wellcome states the work may be used for any purpose without restriction under copyright law.
+- Original: 4757 × 4418 JPEG, 2,696,565 bytes, SHA-256 `3a3ac6602690f51fef618a8c1c6f5f69c5efe2b29eaf9bc1caf3439c06205aa2`.
+- Derived input: centered 9:16 crop, 720 × 1280, saved as `broad-street-map-portrait.jpg` in the isolated ComfyUI input directory. Provenance and credit are recorded in `assets/ASSET_PROVENANCE.md`.
+
+A copy of the official I2V Distilled workflow was created at `workflows/broad_street_i2v_distilled_no_glyph.json` (SHA-256 `4b7f41a3df033f29529b8b120b55f592785537662a0b7e869cdbc3c0ba34eaec`). It:
+
+- Uses the Wellcome map as its first frame.
+- Uses 720 × 1280 portrait output, 49 frames at 24 fps (about 2.04 seconds) for the first low-cost technical sample.
+- Sets `glyph_conditioning=False`.
+- Points the required ByT5 loader filename to the previously load-tested Apache-licensed Google ByT5-small zero-padded compatibility checkpoint.
+- Enables tiled VAE decoding and keeps the official I2V Distilled model, LoRA, scheduler and sampler defaults.
+- Requests a slow controlled push-in and lateral drift while preserving the historical map; new lettering, labels, captions and logos are prohibited. Final titles/subtitles are reserved for FFmpeg.
+
+The custom workflow passed the plugin's graph-integrity checker; its image path and ByT5 symlink resolve correctly. This is workflow preparation and CPU graph validation, not a generated video.
+
+### Model download and GPU resource boundary
+
+The official Vimoo-AI ComfyUI model repository revision `41c2c4e914981a835dc0ba19c1f388d82d8b7456` was selected. The seven required I2V Distilled files total 42,355,577,043 bytes (39.45 GiB): I2V diffusion model, Qwen2.5-VL text encoder, distilled LoRA, SigLIP vision encoder, Wan VAE and their metadata. The original Glyph-SDXL-v2 checkpoint is not included. A resumable background download is running with a lock and log under `/mnt/disk1/ai-rnd/vimoo/logs`; completion has not yet been claimed.
+
+A dedicated launcher binds only to `127.0.0.1:18770`, routes input/output/temp/user directories to the data volume and uses the official 16 GB settings: dynamic VRAM, async offload 2, reserve VRAM 3, cache RAM 6–8. It refuses duplicate launch and never kills another process. Its preflight requires at least 14,000 MiB free VRAM and 32 GiB available RAM.
+
+The preflight was actually run on 2026-11-29 and correctly refused launch: only 11,978 MiB VRAM was free, below the 14,000 MiB threshold. The H3 Studio ComfyUI process on port 18766 remains untouched. Other currently online devices expose no second suitable NVIDIA GPU: XPS15 reports GTX 1650 4 GiB; the Windows desktop reports Intel Arc; other checked nodes did not expose an NVIDIA GPU. Do not kill or unload the H3 process or weaken the memory threshold to force a run.
+
+### Current acceptance state
+
+- **PASS:** isolated ComfyUI/plugin installation, dependency consistency, lint/format, CPU unit tests, frontend tests, ByT5 base checkpoint compatibility, custom workflow graph integrity, asset provenance.
+- **IN PROGRESS:** download of the pinned I2V Distilled weights.
+- **BLOCKED BY RESOURCE HEADROOM:** actual GPU inference; current free VRAM is below the safe threshold.
+- **NOT YET TESTED:** end-to-end Vimoo text encoder load with the fallback checkpoint, I2V sampling, motion quality, temporal consistency, final MP4 decode, and human visual acceptance.
+
+Do not describe the pipeline as video-generation-ready or production-ready until the end-to-end sample is generated, decoded and visually reviewed.
