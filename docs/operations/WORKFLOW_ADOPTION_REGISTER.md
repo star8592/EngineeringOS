@@ -24,6 +24,8 @@ Track which active project agent entrypoints reference the canonical Engineering
 | amath-socthink-skill | [AGENTS.md](https://github.com/star8592/amath-socthink-skill/blob/main/AGENTS.md) | [PR #1](https://github.com/star8592/amath-socthink-skill/pull/1) | Merged |
 | engineering-chronicle | [AGENTS.md](https://github.com/star8592/engineering-chronicle/blob/main/AGENTS.md) | [PR #4](https://github.com/star8592/engineering-chronicle/pull/4) | Merged |
 
+| ZoriaDownloader | [AGENTS.md](https://github.com/star8592/ZoriaDownloader/blob/50fdbc15a2a912945e1bc1a267fdccd0f91af53e/AGENTS.md) | [PR #1](https://github.com/star8592/ZoriaDownloader/pull/1) | Pushed development branch; PR open |
+
 ## Adoption boundaries
 
 - Each project retains its own security, data-isolation, release, rollback, authorization and product-quality contracts.
