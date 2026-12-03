@@ -1,0 +1,1588 @@
+{
+  "date": "2026-12-04",
+  "scope": "owner repository list, current default branch Git tree snapshots; code/config selection and rule scan only",
+  "repository_count": 99,
+  "active_nonempty": 94,
+  "archived": 2,
+  "empty": 3,
+  "eligible": 21103,
+  "scanned": 21103,
+  "missing": 0,
+  "candidate_files": 4015,
+  "runtime_candidate_files": 2658,
+  "rule_hits": {
+    "fixed_port": 2827,
+    "machine_path": 2369,
+    "fixed_business_limit": 2208,
+    "service_url": 2895,
+    "device_identity": 117,
+    "private_network": 90,
+    "secret_literal_candidate": 56
+  },
+  "excluded_session_transcripts": 2,
+  "repositories": [
+    {
+      "repository": "3David",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "2e61ebea8de76d9c968ff6ebc1197c460ccf4d9d",
+      "eligible": 852,
+      "scanned": 852,
+      "missing": 0,
+      "candidate_files": 38,
+      "runtime_candidate_files": 38,
+      "runtime_rule_hits": {
+        "fixed_port": 51,
+        "machine_path": 38,
+        "fixed_business_limit": 8,
+        "service_url": 4
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AccentLab",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "7cf6bcd0393a427f6c64c73c62d4407f5e58427d",
+      "eligible": 557,
+      "scanned": 557,
+      "missing": 0,
+      "candidate_files": 198,
+      "runtime_candidate_files": 71,
+      "runtime_rule_hits": {
+        "fixed_port": 17,
+        "service_url": 13,
+        "fixed_business_limit": 46,
+        "machine_path": 55
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "aelos",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "2fa26d846468020d53a81cafd5f5a56a56916aa6",
+      "eligible": 425,
+      "scanned": 425,
+      "missing": 0,
+      "candidate_files": 92,
+      "runtime_candidate_files": 87,
+      "runtime_rule_hits": {
+        "fixed_port": 31,
+        "fixed_business_limit": 165,
+        "machine_path": 4,
+        "service_url": 7
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AETHER-NOMAD-X1",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "da2f4eaaaaa07f98dab34a8d0cfa82555cabe934",
+      "eligible": 27,
+      "scanned": 27,
+      "missing": 0,
+      "candidate_files": 9,
+      "runtime_candidate_files": 9,
+      "runtime_rule_hits": {
+        "machine_path": 18
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AfterSchoolDuelClub",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "e08f31db49225cd35ae209cf8d32c15f7f21ccfa",
+      "eligible": 10,
+      "scanned": 10,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AfterSchoolDuelClub-Playtest",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "702b14d697197bead12351d869c65889f3f3feaa",
+      "eligible": 569,
+      "scanned": 569,
+      "missing": 0,
+      "candidate_files": 239,
+      "runtime_candidate_files": 30,
+      "runtime_rule_hits": {
+        "machine_path": 35,
+        "fixed_port": 8,
+        "fixed_business_limit": 21
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AI-Bubble-Documentary",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "944294530f0d19c920b4169ae86ac6c383d3e197",
+      "eligible": 349,
+      "scanned": 349,
+      "missing": 0,
+      "candidate_files": 72,
+      "runtime_candidate_files": 72,
+      "runtime_rule_hits": {
+        "device_identity": 3,
+        "machine_path": 682,
+        "fixed_business_limit": 6
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AI-Bubble-Voice-Demos",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "50f0cfde77cd5a9b33b70f5320fcaf9b3221bc01",
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "AI-Subscription-Hub",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "d92be5b71cdef98815eec59f90779f7e48b50584",
+      "eligible": 1704,
+      "scanned": 1704,
+      "missing": 0,
+      "candidate_files": 40,
+      "runtime_candidate_files": 28,
+      "runtime_rule_hits": {
+        "fixed_port": 16,
+        "fixed_business_limit": 17,
+        "private_network": 3,
+        "secret_literal_candidate": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AlphaFactory",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "5f1190c99cc57cc390b0e7abe17e39012670b193",
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "AlphaForecast",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "d3e5fa95528dd5beadb1a8de57a9f295eafe803b",
+      "eligible": 11,
+      "scanned": 11,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "AlphaGPT",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "0ee1189eb76cd1c2da6e72fb73a99694c226910d",
+      "eligible": 31,
+      "scanned": 31,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "amath-socthink-skill",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "ab138f27ef36e08af90e3ab4319115f509cd5d81",
+      "eligible": 14,
+      "scanned": 14,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 3,
+      "runtime_rule_hits": {
+        "service_url": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "AppBridge",
+      "branch": "main",
+      "inventory_status": "archived",
+      "tree_sha": null,
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "ArchDraw",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "114a505c7161a84022ba6c572e07166b54af94ae",
+      "eligible": 656,
+      "scanned": 656,
+      "missing": 0,
+      "candidate_files": 53,
+      "runtime_candidate_files": 50,
+      "runtime_rule_hits": {
+        "fixed_port": 22,
+        "fixed_business_limit": 9,
+        "machine_path": 42
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "Autonomous-Creator-OS",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "1ca72e9e262206f6bd8aad54d8da5058fc3550ec",
+      "eligible": 304,
+      "scanned": 304,
+      "missing": 0,
+      "candidate_files": 19,
+      "runtime_candidate_files": 15,
+      "runtime_rule_hits": {
+        "fixed_port": 6,
+        "machine_path": 3,
+        "fixed_business_limit": 18,
+        "service_url": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "BigFileViewer",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "1c7851ead076be12f7bc89c41c521a6419ada0b2",
+      "eligible": 28,
+      "scanned": 28,
+      "missing": 0,
+      "candidate_files": 5,
+      "runtime_candidate_files": 5,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 3,
+        "fixed_port": 2,
+        "machine_path": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "bisre",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "6df8a2150e98c5bfe7e68a22df97bc6829b79682",
+      "eligible": 293,
+      "scanned": 293,
+      "missing": 0,
+      "candidate_files": 10,
+      "runtime_candidate_files": 10,
+      "runtime_rule_hits": {
+        "machine_path": 6,
+        "fixed_port": 12,
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "BrandForge",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "f80c9ca768b58ed9fbf49d7bf04fbdc8bf8326df",
+      "eligible": 14,
+      "scanned": 14,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "browser-agent-rs",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "5e806a15297a7058d3212a4dd2675734cc798eb9",
+      "eligible": 5,
+      "scanned": 5,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "ChromaticScienceLab",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "50115b84409b65b36590109a6789d51ccb624629",
+      "eligible": 1008,
+      "scanned": 1008,
+      "missing": 0,
+      "candidate_files": 211,
+      "runtime_candidate_files": 55,
+      "runtime_rule_hits": {
+        "machine_path": 48,
+        "fixed_port": 140,
+        "service_url": 11,
+        "device_identity": 4,
+        "fixed_business_limit": 4
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CI-Sovereign",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "7cec9b1758f445aef6f7aadb5a1dc96e3bdea55b",
+      "eligible": 26,
+      "scanned": 26,
+      "missing": 0,
+      "candidate_files": 17,
+      "runtime_candidate_files": 17,
+      "runtime_rule_hits": {
+        "machine_path": 31,
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CJ-DeFi-Handbook",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "85ff480c4a28fd5822772bb562c3c15d4543bb73",
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "claw-code",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "387a8bb13f80093d3b73982732111f23d2942931",
+      "eligible": 141,
+      "scanned": 141,
+      "missing": 0,
+      "candidate_files": 8,
+      "runtime_candidate_files": 8,
+      "runtime_rule_hits": {
+        "secret_literal_candidate": 9,
+        "fixed_business_limit": 6,
+        "private_network": 3,
+        "fixed_port": 4
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ClawRusty",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "66c579f8ea06ce922d5a1b4e0b08176c4c96eaa6",
+      "eligible": 4,
+      "scanned": 4,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "CoinwinInfo",
+      "branch": "main",
+      "inventory_status": "empty",
+      "tree_sha": null,
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "CommerceFlow",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "a3e2ecc1f5c6e8339ae8dbaf6fbca4b44117fee2",
+      "eligible": 966,
+      "scanned": 966,
+      "missing": 0,
+      "candidate_files": 102,
+      "runtime_candidate_files": 81,
+      "runtime_rule_hits": {
+        "fixed_port": 86,
+        "fixed_business_limit": 22,
+        "machine_path": 50,
+        "service_url": 32,
+        "secret_literal_candidate": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CommerceFlow2",
+      "branch": "main",
+      "inventory_status": "archived",
+      "tree_sha": null,
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "CozyFactory",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "597a7b6ea5bdcc6a43a6ea255793a281f3634045",
+      "eligible": 57,
+      "scanned": 57,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "machine_path": 8,
+        "fixed_port": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CreatorLoop",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "101df398a279bd7559449360d9517c75318c51a2",
+      "eligible": 17,
+      "scanned": 17,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "private_network": 1,
+        "fixed_business_limit": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CrossAlpha",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "48d6af355b785ce025a3dea77fbe452b09072dc5",
+      "eligible": 172,
+      "scanned": 172,
+      "missing": 0,
+      "candidate_files": 10,
+      "runtime_candidate_files": 9,
+      "runtime_rule_hits": {
+        "machine_path": 10
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CryptoOpportunityLab",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "93387db2b6c3b8cb1b6309f77a54869e94426483",
+      "eligible": 34,
+      "scanned": 34,
+      "missing": 0,
+      "candidate_files": 9,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "service_url": 7,
+        "fixed_port": 3,
+        "fixed_business_limit": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "CycleAlpha",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "48504615fb5b227ebd1bb23dc4ea3aeda76236e9",
+      "eligible": 1,
+      "scanned": 1,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "DanDao",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "7b0de7fd3c24006fd8f4565cfdda9f7d2be38c4f",
+      "eligible": 331,
+      "scanned": 331,
+      "missing": 0,
+      "candidate_files": 123,
+      "runtime_candidate_files": 96,
+      "runtime_rule_hits": {
+        "fixed_port": 107,
+        "fixed_business_limit": 58
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DanDao-Web-Preview",
+      "branch": "gh-pages",
+      "inventory_status": "tree_complete",
+      "tree_sha": "c351c2bc9f86734dbb982eb6c6d2f2bcc394aced",
+      "eligible": 163,
+      "scanned": 163,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DaoLife",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "21cdfbc77b7bcb5650ddf8c52a0e442d84900e54",
+      "eligible": 26,
+      "scanned": 26,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DataSourceAtlas",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "f2493e0d0b57f2e3e35450402af6246ac73f6aa4",
+      "eligible": 25,
+      "scanned": 25,
+      "missing": 0,
+      "candidate_files": 2,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 1,
+        "machine_path": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DemandOS",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3fe1622d400864658ae2f1185c9601146570f24f",
+      "eligible": 2,
+      "scanned": 2,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "DevControl",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "480b07927830ba6645fa9166c8f9adef7c7c5cb0",
+      "eligible": 439,
+      "scanned": 439,
+      "missing": 0,
+      "candidate_files": 129,
+      "runtime_candidate_files": 98,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 28,
+        "service_url": 69,
+        "fixed_port": 85,
+        "machine_path": 13,
+        "secret_literal_candidate": 7,
+        "device_identity": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "devcontrol-autopilot",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "9dd7f0d26a7d30147ff2beb51435177a0f98a008",
+      "eligible": 7,
+      "scanned": 7,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "DevControl-China",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3c2f1024a867eaa08bf040adaecb13be26b33e4a",
+      "eligible": 738,
+      "scanned": 738,
+      "missing": 0,
+      "candidate_files": 228,
+      "runtime_candidate_files": 153,
+      "runtime_rule_hits": {
+        "fixed_port": 114,
+        "service_url": 299,
+        "fixed_business_limit": 12,
+        "private_network": 4,
+        "device_identity": 12,
+        "machine_path": 11
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DevControl-Next",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "46a62315a13c848c7cfe11136a9cb8c3151d9c89",
+      "eligible": 1150,
+      "scanned": 1150,
+      "missing": 0,
+      "candidate_files": 313,
+      "runtime_candidate_files": 185,
+      "runtime_rule_hits": {
+        "fixed_port": 175,
+        "service_url": 334,
+        "fixed_business_limit": 16,
+        "private_network": 5,
+        "device_identity": 11,
+        "machine_path": 22
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DevControl-Next-2",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "25172951cbcfbae1e9e2c533612d6c31ae23eccd",
+      "eligible": 17,
+      "scanned": 17,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 3,
+      "runtime_rule_hits": {
+        "machine_path": 2,
+        "fixed_business_limit": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DevControl-Next-Downloads",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "afc39ed47590f566bae89b600ace9a07889db122",
+      "eligible": 4,
+      "scanned": 4,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 3,
+      "runtime_rule_hits": {
+        "service_url": 3,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "DevControl2",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "63b0420ca17fd61a7e34c43e424474a438729d55",
+      "eligible": 452,
+      "scanned": 452,
+      "missing": 0,
+      "candidate_files": 102,
+      "runtime_candidate_files": 82,
+      "runtime_rule_hits": {
+        "machine_path": 21,
+        "fixed_business_limit": 10,
+        "service_url": 160,
+        "fixed_port": 87,
+        "private_network": 4,
+        "device_identity": 6
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "engineering-chronicle",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "ff7336ec317df5dbe7f1b75c2fd457075e358f5f",
+      "eligible": 11,
+      "scanned": 11,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "EngineeringOS",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3ad0a79e038d0965cd8cfd4cb3529b5e6adb74af",
+      "eligible": 264,
+      "scanned": 264,
+      "missing": 0,
+      "candidate_files": 18,
+      "runtime_candidate_files": 17,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 2,
+        "machine_path": 14,
+        "service_url": 5,
+        "fixed_port": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "EnglishLeap",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "82eaafbbb7f4771fe097a1b8e00ee9baf42ce628",
+      "eligible": 75,
+      "scanned": 75,
+      "missing": 0,
+      "candidate_files": 15,
+      "runtime_candidate_files": 13,
+      "runtime_rule_hits": {
+        "machine_path": 4,
+        "fixed_business_limit": 8,
+        "fixed_port": 7,
+        "service_url": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "FateVector",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "1768882ec015ca89c222ea4cd4360aabe26de236",
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "FeatherDB",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "e5be5c7dab89e80bd8035dec8f249f233af9ff23",
+      "eligible": 46,
+      "scanned": 46,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "FilmHarbor",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "5e467b3117c7f1f89820251fc3aa51fc4617ca2b",
+      "eligible": 6,
+      "scanned": 6,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "GlobalGameAssetVault",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3ba94a31577dd22e541378de769276cecce1ed99",
+      "eligible": 63,
+      "scanned": 63,
+      "missing": 0,
+      "candidate_files": 5,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 1,
+        "machine_path": 28
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "GlobalGameFoundry",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "48aa27b31552ab2908c6ea7f9a3047b83fcee8e1",
+      "eligible": 1310,
+      "scanned": 1310,
+      "missing": 0,
+      "candidate_files": 273,
+      "runtime_candidate_files": 110,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 54,
+        "machine_path": 145,
+        "fixed_port": 26,
+        "service_url": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "GlobalMediaFactory",
+      "branch": "main",
+      "inventory_status": "empty",
+      "tree_sha": null,
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "GlobalMusicFoundry",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "4417e51a97fe6703da288d1d5b8440547b4ce0e8",
+      "eligible": 78,
+      "scanned": 78,
+      "missing": 0,
+      "candidate_files": 4,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "fixed_port": 2,
+        "fixed_business_limit": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "GlobalWorkOS",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "a7128ee293864f48089230aa24e6ecd7d300be56",
+      "eligible": 37,
+      "scanned": 37,
+      "missing": 0,
+      "candidate_files": 10,
+      "runtime_candidate_files": 9,
+      "runtime_rule_hits": {
+        "fixed_port": 8,
+        "machine_path": 4,
+        "service_url": 4,
+        "fixed_business_limit": 8
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "gpt2",
+      "branch": "main",
+      "inventory_status": "empty",
+      "tree_sha": null,
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "HIDDEN-LOT",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "5c85b2a3ef57f3e6abcec74abc40ba5d91cfb35c",
+      "eligible": 0,
+      "scanned": 0,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "Industrial-CAD-Agent",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "cb6d8f5a56c20f136371a0fe8a3ead3941e1711c",
+      "eligible": 530,
+      "scanned": 530,
+      "missing": 0,
+      "candidate_files": 6,
+      "runtime_candidate_files": 6,
+      "runtime_rule_hits": {
+        "fixed_port": 3,
+        "fixed_business_limit": 13
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "Kangaroo-Practice-Simulator",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "2b9a4eb45bd42ba4508a75029b78c9914c7f7069",
+      "eligible": 1327,
+      "scanned": 1327,
+      "missing": 0,
+      "candidate_files": 275,
+      "runtime_candidate_files": 209,
+      "runtime_rule_hits": {
+        "fixed_port": 51,
+        "service_url": 85,
+        "fixed_business_limit": 173,
+        "machine_path": 159
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "LocalLog",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "aaaecb48c3f5419e0b3f3d7e67c06cda1e6a3c8d",
+      "eligible": 1,
+      "scanned": 1,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "Math-Kangaroo-Archive",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "93b2a4ecab397355d1c986aae1db9449644a7c21",
+      "eligible": 11,
+      "scanned": 11,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "OneShot-Intelligence",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "183550ee2229742e6407a3774a52aa9c894d50bd",
+      "eligible": 27,
+      "scanned": 27,
+      "missing": 0,
+      "candidate_files": 4,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 8
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "open-immersive-atlas",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "82db2eda1437d9dfb5c174d752721d94490bc5db",
+      "eligible": 68,
+      "scanned": 68,
+      "missing": 0,
+      "candidate_files": 8,
+      "runtime_candidate_files": 6,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 8
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "openai-secret-auditor",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3526158ac9752653819934309beed3c6906ae885",
+      "eligible": 18,
+      "scanned": 18,
+      "missing": 0,
+      "candidate_files": 2,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "machine_path": 4,
+        "fixed_port": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "OpenIndieCommerce",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "893b78db02247213abbf9369453cd6678fbeb3d9",
+      "eligible": 19,
+      "scanned": 19,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "fixed_port": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "OpsPilot",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "ec95524aefddd74015a1af1428c0c449f366dd6a",
+      "eligible": 17,
+      "scanned": 17,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "PinkSleepAI",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "a41cb1eee1eeab7882e81ce8751393d21917036b",
+      "eligible": 11,
+      "scanned": 11,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "PlayMoru-Chess-Duel",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "93daac2aef87b6619b7b855edb87860a6301e7a9",
+      "eligible": 341,
+      "scanned": 341,
+      "missing": 0,
+      "candidate_files": 146,
+      "runtime_candidate_files": 140,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 243,
+        "fixed_port": 81,
+        "machine_path": 26
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ProductSignalLab",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "7922008bd61af450ce945c10c68085b5e18a7cd2",
+      "eligible": 181,
+      "scanned": 181,
+      "missing": 0,
+      "candidate_files": 18,
+      "runtime_candidate_files": 9,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 24,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "QingyunPalace-Playtest",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "f382a5660f49a265bbfd63df08d8cd700c46d88f",
+      "eligible": 79,
+      "scanned": 79,
+      "missing": 0,
+      "candidate_files": 9,
+      "runtime_candidate_files": 6,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 12,
+        "machine_path": 1,
+        "fixed_port": 4
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "RoleForge",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "5279f280c93ff6a3bb2183b524d7eed46dbb8dc9",
+      "eligible": 24,
+      "scanned": 24,
+      "missing": 0,
+      "candidate_files": 2,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "machine_path": 1,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "RuralCourierAdventure",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "4c750d01a8ac00a8b6827301558589f65eb4e872",
+      "eligible": 97,
+      "scanned": 97,
+      "missing": 0,
+      "candidate_files": 32,
+      "runtime_candidate_files": 18,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 3,
+        "fixed_port": 13,
+        "machine_path": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "RustContentFactory",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "a999ee0d18fe56d50c31446e05ac2a4f65d89f61",
+      "eligible": 6,
+      "scanned": 6,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "rustmesh",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "b8e5a84a38f1bfb121ee76e275a9b7e9f7649de9",
+      "eligible": 87,
+      "scanned": 87,
+      "missing": 0,
+      "candidate_files": 6,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 2,
+        "fixed_port": 1,
+        "private_network": 3
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "rustmesh-native",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "8cd18258536cdfed770ca7850a61e543dce0800d",
+      "eligible": 18,
+      "scanned": 18,
+      "missing": 0,
+      "candidate_files": 3,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "fixed_port": 4,
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "RustMicroSoftwareFactory",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "b8a3daa15ee332f9abf30c7799946c55971b44bd",
+      "eligible": 11,
+      "scanned": 11,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "machine_path": 3,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ShengxueCompass",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "f62f632b7b88a13458345281ab693a22b984d03e",
+      "eligible": 23,
+      "scanned": 23,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "shortdrama-weekly",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "b62fe1d5fd64540ac8414dd96fd6198500bcfb02",
+      "eligible": 94,
+      "scanned": 94,
+      "missing": 0,
+      "candidate_files": 40,
+      "runtime_candidate_files": 40,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 29,
+        "machine_path": 46,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ShortDramaFactory",
+      "branch": "master",
+      "inventory_status": "tree_complete",
+      "tree_sha": "a77c554b410d8dd7b70fee6edbeca499e910a6df",
+      "eligible": 249,
+      "scanned": 249,
+      "missing": 0,
+      "candidate_files": 47,
+      "runtime_candidate_files": 35,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 91,
+        "fixed_port": 28,
+        "machine_path": 2,
+        "private_network": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "SocthinkLearningEngine",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "434ff9ce65c3dcdf03ec5c60d03405c9ee174568",
+      "eligible": 136,
+      "scanned": 136,
+      "missing": 0,
+      "candidate_files": 36,
+      "runtime_candidate_files": 35,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 9,
+        "fixed_port": 34
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "star8592.github.io",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "1bb9b7dea3f271c6b529956b11d1ca6f81e71acf",
+      "eligible": 113,
+      "scanned": 113,
+      "missing": 0,
+      "candidate_files": 5,
+      "runtime_candidate_files": 5,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "stocksmap",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "7eade925478019c022f9ccff1d8a4df2c26e880b",
+      "eligible": 113,
+      "scanned": 113,
+      "missing": 0,
+      "candidate_files": 47,
+      "runtime_candidate_files": 46,
+      "runtime_rule_hits": {
+        "fixed_port": 2,
+        "fixed_business_limit": 110,
+        "service_url": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "storyforge-studio",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "e6dd3581307af82250321e89f9f33c94badb08a1",
+      "eligible": 95,
+      "scanned": 95,
+      "missing": 0,
+      "candidate_files": 36,
+      "runtime_candidate_files": 35,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 32,
+        "fixed_port": 60,
+        "secret_literal_candidate": 14
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "tidebound",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "ce16a94a768c83889744f85bbf3cad8fef1f3cba",
+      "eligible": 586,
+      "scanned": 586,
+      "missing": 0,
+      "candidate_files": 98,
+      "runtime_candidate_files": 67,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 51,
+        "fixed_port": 47,
+        "machine_path": 20,
+        "secret_literal_candidate": 1,
+        "service_url": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "video-factory-v2",
+      "branch": "master",
+      "inventory_status": "tree_complete",
+      "tree_sha": "e0346af117139964893958671202a26b63d52871",
+      "eligible": 707,
+      "scanned": 707,
+      "missing": 0,
+      "candidate_files": 119,
+      "runtime_candidate_files": 91,
+      "runtime_rule_hits": {
+        "fixed_port": 97,
+        "machine_path": 158,
+        "fixed_business_limit": 45,
+        "private_network": 2
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "video-reverse-engine",
+      "branch": "auto/stonkfly-20260911-134336-stonkfly",
+      "inventory_status": "tree_complete",
+      "tree_sha": "e6c1f52f1a4acc561b4e07fce28335b25742d530",
+      "eligible": 56,
+      "scanned": 56,
+      "missing": 0,
+      "candidate_files": 26,
+      "runtime_candidate_files": 21,
+      "runtime_rule_hits": {
+        "machine_path": 25,
+        "fixed_port": 12,
+        "fixed_business_limit": 8
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "VocabLearningPlatform",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "991425cf3a1ca0f9c4a22b2a28012d0c6b384218",
+      "eligible": 376,
+      "scanned": 376,
+      "missing": 0,
+      "candidate_files": 50,
+      "runtime_candidate_files": 47,
+      "runtime_rule_hits": {
+        "fixed_port": 37,
+        "service_url": 5,
+        "fixed_business_limit": 31,
+        "machine_path": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "Web3ReasonLab",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "437d9d4799c7a84f437f6c6fc064f7950ff92db3",
+      "eligible": 24,
+      "scanned": 24,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "WeChatOps",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "ffb69797eb47889ef131757597db368b015db858",
+      "eligible": 4,
+      "scanned": 4,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "writing-doctor",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "1b55d9abeb2f31ca77874fff04bb2a9b6d8b0c09",
+      "eligible": 156,
+      "scanned": 156,
+      "missing": 0,
+      "candidate_files": 5,
+      "runtime_candidate_files": 4,
+      "runtime_rule_hits": {
+        "fixed_port": 2,
+        "fixed_business_limit": 5
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "xianyu-customer-android",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "3fb3fa2ab01c12bcbe743284fdd9d40647ff5ae2",
+      "eligible": 48,
+      "scanned": 48,
+      "missing": 0,
+      "candidate_files": 6,
+      "runtime_candidate_files": 6,
+      "runtime_rule_hits": {
+        "fixed_port": 10,
+        "machine_path": 7
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "zoria-control",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "66fa4c6cee95f78406b0151d2754f5507c7f820a",
+      "eligible": 654,
+      "scanned": 654,
+      "missing": 0,
+      "candidate_files": 142,
+      "runtime_candidate_files": 109,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 28,
+        "service_url": 175,
+        "fixed_port": 110,
+        "private_network": 4,
+        "machine_path": 17,
+        "device_identity": 6
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "zoria-infra-preflight",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "8647cf143abc0b513d9c8c8a6608d59001c115e7",
+      "eligible": 13,
+      "scanned": 13,
+      "missing": 0,
+      "candidate_files": 2,
+      "runtime_candidate_files": 2,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 2,
+        "fixed_port": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ZoriaAndroidFabric",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "37f93bcbe955c64139367a297f27d6346d48c6d5",
+      "eligible": 117,
+      "scanned": 117,
+      "missing": 0,
+      "candidate_files": 60,
+      "runtime_candidate_files": 17,
+      "runtime_rule_hits": {
+        "fixed_business_limit": 7,
+        "fixed_port": 12,
+        "device_identity": 23,
+        "private_network": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "ZoriaDownloader",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "c2b88a4c893c01d73cdd09b1803df7df17ad6dad",
+      "eligible": 6,
+      "scanned": 6,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    },
+    {
+      "repository": "ZoriaEngine",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "df5073b50ca526087796982f4f824154eec660f8",
+      "eligible": 87,
+      "scanned": 87,
+      "missing": 0,
+      "candidate_files": 1,
+      "runtime_candidate_files": 1,
+      "runtime_rule_hits": {
+        "machine_path": 1
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "Zoryvia",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "0febcc6beb803015adbce9513b25491573c48178",
+      "eligible": 1052,
+      "scanned": 1052,
+      "missing": 0,
+      "candidate_files": 404,
+      "runtime_candidate_files": 306,
+      "runtime_rule_hits": {
+        "fixed_port": 31,
+        "fixed_business_limit": 25,
+        "service_url": 396,
+        "secret_literal_candidate": 1,
+        "machine_path": 52,
+        "private_network": 7
+      },
+      "review_status": "OPEN_REVIEW"
+    },
+    {
+      "repository": "zoryvia-field-notes",
+      "branch": "main",
+      "inventory_status": "tree_complete",
+      "tree_sha": "aa7a7896ddd0654342ccab9e7c6c660785f1d4a4",
+      "eligible": 2,
+      "scanned": 2,
+      "missing": 0,
+      "candidate_files": 0,
+      "runtime_candidate_files": 0,
+      "runtime_rule_hits": {},
+      "review_status": "NO_RULE_HITS_NOT_CERTIFIED"
+    }
+  ]
+}
