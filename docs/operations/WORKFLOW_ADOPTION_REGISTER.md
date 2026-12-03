@@ -1,6 +1,6 @@
 # Research-first engineering workflow adoption register
 
-Updated: 2026-11-29  
+Updated: 2026-12-03  
 Canonical standard: [RESEARCH_FIRST_ENGINEERING_WORKFLOW.md](RESEARCH_FIRST_ENGINEERING_WORKFLOW.md)
 
 ## Purpose
@@ -24,6 +24,8 @@ Track which active project agent entrypoints reference the canonical Engineering
 | amath-socthink-skill | [AGENTS.md](https://github.com/star8592/amath-socthink-skill/blob/main/AGENTS.md) | [PR #1](https://github.com/star8592/amath-socthink-skill/pull/1) | Merged |
 | engineering-chronicle | [AGENTS.md](https://github.com/star8592/engineering-chronicle/blob/main/AGENTS.md) | [PR #4](https://github.com/star8592/engineering-chronicle/pull/4) | Merged |
 
+| Zoryvia website | [AGENTS.md](https://github.com/star8592/Zoryvia/blob/b1cf03d91e7c0e52db27a7a3a933963c838ee8e1/AGENTS.md) | Main entrypoint verified; [PR #361](https://github.com/star8592/Zoryvia/pull/361) candidate | On main (entrypoint); candidate release not activated |
+
 ## Adoption boundaries
 
 - Each project retains its own security, data-isolation, release, rollback, authorization and product-quality contracts.
@@ -34,3 +36,10 @@ Track which active project agent entrypoints reference the canonical Engineering
 ## Shared experiment proving the loop
 
 [EXP-053 — Historical short-form video pipeline feasibility](../experiments/EXP-053-history-shortform-video-pipeline.md) records external model/license research, actual Z890 TTS generations, a no-Glyph ByT5 compatibility experiment, isolated ComfyUI tests, a public-domain asset and the current GPU blocker. It distinguishes verified results from pending end-to-end video generation and human quality acceptance.
+
+## Reusable narrow static-site release experiment — 2026-12-03
+
+- Problem and baseline: Zoryvia's video-specific release scope rejected unrelated tool-center changes; replacing a whole site from a stale branch would risk existing tools, video and checkout. Use the real current snapshot, not stale repo HTML, as baseline. The actual production snapshot was `20261203T023549Z-b1cf03d91e7c`.
+- Research and comparison: reuse the existing Zoryvia snapshot/overlay/manifest/activation/rollback implementation and the EngineeringOS [rapid delivery architecture](SHARED_RAPID_DELIVERY_ARCHITECTURE.md), rather than install a new deployment framework. This iteration used known internal evidence; no new upstream dependency or fresh external benchmark was necessary. Compare full-site overwrite (rejected) with an exact additive overlay (selected).
+- Minimal experiment and integration: [Zoryvia commit 04908896](https://github.com/star8592/Zoryvia/commit/049088968f229f51666191ae002d17013426ba06) adds the `--toolhub` profile to the existing publisher, preserves other paths, checks content-addressed assets and origin/public response bytes, and rejects catalog deletion, changed video/order pages, invalid or extra assets. 35 focused tests passed, including isolated positive/negative preflight fixtures. Actual read-only production snapshot rehearsal returned `DRY_RUN_PASS`, 386 candidate files, 3,272 link references, 12 rehearsal routes and four exact changed/added paths; zero retired paths. Existing release rollback rehearsal passed. Archive SHA256 `d0702e041350464c0cac23561accfb1273958b563bc79999ad55c02ba960a5bd`. The release was NOT activated; production verification and market feedback remain unknown. [Design and implementation record](https://github.com/star8592/Zoryvia/blob/049088968f229f51666191ae002d17013426ba06/docs/strategy/GLOBAL_TOOLHUB_DESIGN_V2.md).
+- Adoption guidance: for other static products, adapt existing release profiles and compare actual baseline/candidate hashes; preserve all unrelated bytes; use immutable assets and existing atomic activation and rollback. Never treat a local rehearsal as a live deployment, or infer actual customer usage from link checks. No new privileged service, approval gate, or rollout to other projects is claimed.
