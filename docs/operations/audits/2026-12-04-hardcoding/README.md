@@ -49,3 +49,10 @@
 - Zoryvia PR #378（d965f8f）：私有转录CLI移除固定ASR解释器磁盘路径；通过--asr-python或ZORYVIA_ASR_PYTHON选择已批准绝对可执行文件，显式参数优先，保持虚拟环境launcher路径而非resolve到系统Python；缺失配置在调用worker前拒绝。6项原转录回归+3项配置测试通过（206089），原FFmpeg真实媒体处理及测试backend证据不等同真实模型推理或商品交付。CI kernel进行中/validate排队（206092）；未改正式站点、数据或调度配置。
 - Vocab #198六类CI通过（source-audit、backup-health、rust、frontend、demo-postgres、tenant-rls），staff-auth在push和PR两次失败（206050/206052）；未获取明确失败步骤/日志，job API返回空steps（206064），run详情查询超时（206092）。main原991425c也存在既有CI失败记录，但尚不能证明是同一根因。保留OPEN状态，不宣称CI全面通过或擅自合并。此前其他PR仍OPEN；EnglishLeap verify仍排队（206050）。
 - 原99仓库/21,103文件/4,015候选的基线不重写。此次实际新增三个产品PR、15项测试结果；跨环境运维模板、服务地址与全候选语义复核仍有未完成项。禁止对未获证据的生产系统批量修改；未执行部署或重启。
+
+## 第五轮：仓库清单扩容与首项合并（2026-12-04）
+
+- DevControl-Next #129（dc78e12）、zoria-control #245（c77dfa6）：发现归档CLI的仓库枚举固定 `gh repo list --limit 1000` 会静默漏掉超过1000的仓库。替换为授权owner REST分页；个人账号使用当前认证owner清单，组织使用授权可见清单，其他个人账号全量清单拒绝（可显式指定单仓库）；检查重复页。各6项配置/分页测试（含1001模拟仓库、组织和重复页）+5项原归档保护通过（206200），Next额外7项原审计检查器测试通过（206169）。实际Next只读枚举99仓库与独立CLI集合一致（206206），未归档、下载或删除任何制品。权限范围由当前凭证决定，不是跨账号可见性承诺，分页不是并发变更下的原子快照。新提交后CI待验收，未部署。
+- 旧Next d4c04c7：verify成功、no-new-hardcoding失败（206156）；变更文件对原有baseline的回归命中为0（206163），不代表完整工作流通过；job API空steps（206174），未确认具体失败原因，不刷新baseline或削弱检查。Vocab #198 staff-auth仍两次失败，job API空steps。EnglishLeap #52仍排队。Zoryvia #378两项CI通过，但main已推进且既有调度调用需要明确ASR配置，暂未部署。SOCTHINK #438 CI通过，main存在独立自动部署流程，迁移 approved roots 前不自动合并。
+- RustMicroSoftwareFactory #2已合并，GitHub返回MERGED且远程main=85741b2a2f444788025991d3c4931f24f472eab3（206209）。原PR两条validate成功，main基线b8a3daa未变，匹配head 1a4bbb5合并；仅开发环境doctor及测试文档，无生产部署。实际操作者仍需使用现有批准的工作区/代理策略。
+- 继续保留初始99仓库/21,103文件/4,015候选基线，不将局部修复扩展成全量合规声明。除上述已合并开发工具，其他产品PR仍需对应CI和迁移证据。
