@@ -42,3 +42,10 @@
 - VocabLearningPlatform PR #198（6ff8cca）：真实最新main 991425c中，20词教学约束分散在普通/批量/原创词表发布、直播课堂、补练、备课和帮助页，另有3处已应用PostgreSQL存储约束。引入config/teaching-policy.json作为版本化来源，生成Rust与Vue常量，并在现有CI检查生成漂移与存储契约一致性。保留原20词策略，不擅自提升上限；不是运行时可调策略，未来扩容必须正式迁移并验证历史数据、重放和教学生命周期。原有数据库迁移文件未修改。
 - 本地59项Rust、301项Vue、2项策略一致性测试和前端生产构建通过；Clippy初次发现两处既有测试中的不可见字符与SSO测试模块位置问题，已等价转义/移动后全量通过，无授权逻辑改动。前端npm离线缓存缺失后正常锁定安装成功，Node依赖仍有版本范围警告，构建有500KB分块提示。稀疏检出缺失文件造成首次全仓库审计失败，补齐内容/部署/public后复验605跟踪文件、529文本、0错误、38警告（10外部URL待核查、28缺末尾换行）；证据205901/205903/205907/205914/205921/205924。未做数据库迁移、生产发布或真实业务写入。
 - 截至205924：SOCTHINK #438 五项CI成功，RustMicroSoftwareFactory #2 validate成功，EnglishLeap #52 verify仍排队，ZoriaEngine #1和EngineeringOS #84未报告CI，Vocab #198刚提交尚无CI结果；所有6个PR均OPEN。现有修复分支不得计为生产已修复。Vocab统一登录/支付信任地址、其他核心系统部署路径仍需真实语义复核，不为消除字面量降低认证安全性。
+
+## 第四轮：双控制系统运维路径与视频转录环境（2026-12-04）
+
+- DevControl-Next PR #129（d4c04c7）、zoria-control PR #245（a82563e）：最新源码检查确认两个项目的CI guardian与GitHub归档CLI均依赖固定开发磁盘路径，归档CLI还默认个人GitHub账号。改为各项目独立XDG用户状态目录（保留CI_GUARD_ROOT覆盖），拒绝相对根和不安全任务名；归档CLI要求明确owner及绝对root（参数或环境），删除仍需绝对mirror-root且原独立文件系统校验保持。现有systemd unit保留站点部署路径/挂载保护，并显式传入原owner/root，未将站点配置误当通用产品默认。各3项隔离配置测试、bash语法检查通过（206074）；没有调用真实GitHub归档、下载、删除或安装服务。已有部署须先继承其批准的参数；CI guard原有超时调度不在本轮改动范围。Next verify进行中/no-new-hardcoding排队，zoria-control尚无CI报告（206092）。
+- Zoryvia PR #378（d965f8f）：私有转录CLI移除固定ASR解释器磁盘路径；通过--asr-python或ZORYVIA_ASR_PYTHON选择已批准绝对可执行文件，显式参数优先，保持虚拟环境launcher路径而非resolve到系统Python；缺失配置在调用worker前拒绝。6项原转录回归+3项配置测试通过（206089），原FFmpeg真实媒体处理及测试backend证据不等同真实模型推理或商品交付。CI kernel进行中/validate排队（206092）；未改正式站点、数据或调度配置。
+- Vocab #198六类CI通过（source-audit、backup-health、rust、frontend、demo-postgres、tenant-rls），staff-auth在push和PR两次失败（206050/206052）；未获取明确失败步骤/日志，job API返回空steps（206064），run详情查询超时（206092）。main原991425c也存在既有CI失败记录，但尚不能证明是同一根因。保留OPEN状态，不宣称CI全面通过或擅自合并。此前其他PR仍OPEN；EnglishLeap verify仍排队（206050）。
+- 原99仓库/21,103文件/4,015候选的基线不重写。此次实际新增三个产品PR、15项测试结果；跨环境运维模板、服务地址与全候选语义复核仍有未完成项。禁止对未获证据的生产系统批量修改；未执行部署或重启。
