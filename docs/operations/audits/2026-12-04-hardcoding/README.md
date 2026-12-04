@@ -56,3 +56,12 @@
 - 旧Next d4c04c7：verify成功、no-new-hardcoding失败（206156）；变更文件对原有baseline的回归命中为0（206163），不代表完整工作流通过；job API空steps（206174），未确认具体失败原因，不刷新baseline或削弱检查。Vocab #198 staff-auth仍两次失败，job API空steps。EnglishLeap #52仍排队。Zoryvia #378两项CI通过，但main已推进且既有调度调用需要明确ASR配置，暂未部署。SOCTHINK #438 CI通过，main存在独立自动部署流程，迁移 approved roots 前不自动合并。
 - RustMicroSoftwareFactory #2已合并，GitHub返回MERGED且远程main=85741b2a2f444788025991d3c4931f24f472eab3（206209）。原PR两条validate成功，main基线b8a3daa未变，匹配head 1a4bbb5合并；仅开发环境doctor及测试文档，无生产部署。实际操作者仍需使用现有批准的工作区/代理策略。
 - 继续保留初始99仓库/21,103文件/4,015候选基线，不将局部修复扩展成全量合规声明。除上述已合并开发工具，其他产品PR仍需对应CI和迁移证据。
+
+
+## 第六至七轮：游戏雷达路径、课堂验收与路径语义检查（2026-12-04）
+
+- Z890 的 GitHub CLI 返回401（206294），独立已连接 GitHub 插件仍可读写已授权仓库；未修改主机凭证或绕过访问权限。
+- GlobalGameFoundry #626（c2988d0）：每日雷达脚本移除旧工作区固定磁盘路径，定位自身checkout并检查工作区Cargo manifest，保留采集、趋势、互斥锁及站点systemd配置。4项隔离wrapper测试通过（206302，stub Cargo），未执行市场采集、合并或部署。
+- Vocab #198（1deba745）：旧CI staff-auth日志确认HTTP连接拒绝，CI仅迁移至0024而新服务要求0049/0050。PostgreSQL18.6 SSO RLS/唯一性/旧会话测试通过（206324）；完整本地dev模式HTTP验收通过前段后在正式课堂专属补练处返回409，未放宽权限（206338）。修复CI补齐0024之后迁移及真实词表种子、使用隔离正式课堂模式、增加启动失败即停止的就绪检查；YAML/bash契约通过（206347）。实际完整本地课堂HTTP/HTTPS（含浏览器登录、租户隔离、单人补练、家长隐私、撤销、账号恢复）通过206350；合成教学账号，无真实学生数据，备份恢复/擦除未运行。最新CI run47247585585六类通过，staff-auth已越过启动失败及4项业务断言，随后在GET /auth/teaching/catalog（verify_curriculum_http.py:88）8秒HTTP读超时（job144754694284），待实际性能定位；不提升超时冒充修复。
+- DevControl-Next #129：旧CI job144735290507最终审计明确两处新增命中：maintenance_register.json历史归档路径、devcontrol-next-upgrade-prestart.conf的systemd %h/.local路径。前者为append-only事件证据（现有校验器检查/渲染），后者为按用户展开的可移植路径；两处均保留原证据或安装配置，未刷新baseline。扫描器仅对维护事件summary的host_path分类为reference，其他字段及secret规则不豁免；对受限user-systemd Exec指令中合法%h展开路径分类portable_home_path，仍计入库存，拒绝路径穿越、字面路径和%%h。原7项+新增3项测试通过，实际两个文件零新增回归，保留历史库存（206426）。源码与测试已提交f30736d，CI run47255694482排队、47255694490运行中。尚未确认完整远程仓库审计PASS，未合并/部署。
+- 不更改初始全账号统计；本轮审计语义修正不等于消除所有历史硬编码或新的安全认证。所有新增业务修复仍需CI及相应部署配置迁移证据。
