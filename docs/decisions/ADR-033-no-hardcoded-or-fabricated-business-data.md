@@ -71,3 +71,12 @@ identify likely violations but cannot prove universal absence.
 Source: direct owner directive. Supersedes any older EngineeringOS defaults
 that suggested generated customers, placeholder transactions or fabricated
 user scenarios as routine substitutes for production evidence.
+
+## Operational audit evidence (2026-12-04)
+
+The owner-wide current-default-branch hardcoding candidate baseline is recorded in
+[2026-12-04 portfolio audit](../operations/audits/2026-12-04-hardcoding/README.md).
+Use `scripts/audit_runtime_hardcoding.py` for repeatable repository-specific
+candidate scans. Rule matches require human/agent semantic review; a clean scan
+alone does not establish compliance. Keep project-specific verified remediation
+and rollback evidence; do not add a second blanket release gate.
