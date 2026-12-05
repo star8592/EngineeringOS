@@ -37,6 +37,10 @@ Track which active project agent entrypoints reference the canonical Engineering
 
 [EXP-053 — Historical short-form video pipeline feasibility](../experiments/EXP-053-history-shortform-video-pipeline.md) records external model/license research, actual Z890 TTS generations, a no-Glyph ByT5 compatibility experiment, isolated ComfyUI tests, a public-domain asset and the current GPU blocker. It distinguishes verified results from pending end-to-end video generation and human quality acceptance.
 
+
+
+[EXP-054 — Point-in-time availability for market and event data](../experiments/EXP-054-btc-point-in-time-availability.md) records a reusable no-lookahead contract: separate event time, source publication time, first-seen/ingestion/validation time and decision knowledge cutoff. Its 9/9 standard-library fixtures cover CFTC-style delayed release, macro revisions, historical backfill, missing publication timestamps and timezone normalization. This is a minimal temporal-semantics experiment only; live source ingestion, Z890 verification, database integration and strategy performance remain unverified. The originating [CryptoOpportunityLab BTCIS PR #10](https://github.com/star8592/CryptoOpportunityLab/pull/10) is still a draft and is not represented as merged or deployed.
+
 ## Reusable narrow static-site release experiment — 2026-12-03
 
 - Problem and baseline: Zoryvia's video-specific release scope rejected unrelated tool-center changes; replacing a whole site from a stale branch would risk existing tools, video and checkout. Use the real current snapshot, not stale repo HTML, as baseline. The actual production snapshot was `20261203T023549Z-b1cf03d91e7c`.
